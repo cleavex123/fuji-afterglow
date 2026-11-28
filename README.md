@@ -51,4 +51,4 @@ Install Python dependencies with **python -m pip install -r requirements.txt**. 
     python tools/build_image.py path/to/original/firmware.bin build/afterglow.elf build/fuji-afterglow-r3.bin
     python tools/verify_image.py path/to/original/firmware.bin --image build/fuji-afterglow-r3.bin
 
-The test harness runs the ARM code with simulated RAM and checks key positions, repeated presses, timing, color transitions and the brightness pipeline. USB hardware, on-device frame rate and emergency recovery are outside its scope.\
+The test harness runs the ARM code with simulated RAM and checks key positions, repeated presses, timing, color transitions and the brightness pipeline. USB hardware, on-device frame rate and emergency recovery are outside its scope.
