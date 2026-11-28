@@ -1,0 +1,182 @@
+{
+  "artifact": "fuji-afterglow-r3.bin",
+  "status": "owner-tested-on-one-fuji-v2-ansi",
+  "source": "Vendor V28 firmware.bin",
+  "source_size": 41984,
+  "source_sha256": "abb8221b9676ee50a2d6466d42bbc8b0718203fc16ba9873d5f102af25c71415",
+  "candidate_size": 41984,
+  "candidate_sha256": "eab51e72760bc89a51305310ab5b934296a3e7dac5f2da2dc4903fb538012702",
+  "changed_byte_count": 1480,
+  "patch_sections": [
+    {
+      "section": ".patch.wave_cadence",
+      "address": "0x08009498",
+      "size": 4,
+      "sha256": "6989c5a707e04a7673c287f1aadd1d71fa9d4d776379e716ef1c1f4963ba8e7f"
+    },
+    {
+      "section": ".text.custom_wave_cadence",
+      "address": "0x08008f38",
+      "size": 40,
+      "sha256": "d84d2e726ff60a7fa270c863a26e32f9876f30a7a2e256076f28cf919ad99439"
+    },
+    {
+      "section": ".patch.brightness",
+      "address": "0x080094c4",
+      "size": 4,
+      "sha256": "d05a67afc655665d988113458966348250f66e889cca591e31bf4b0c1607f645"
+    },
+    {
+      "section": ".text.custom_brightness",
+      "address": "0x0800b9a4",
+      "size": 38,
+      "sha256": "f8dd1469b0507dc50336ece559fa67a64fa5ef590b887788d0471b359178f194"
+    },
+    {
+      "section": ".patch.tick_entry",
+      "address": "0x0800ce38",
+      "size": 4,
+      "sha256": "2ade87f5da4b6e18f41f67ce5c4edd135c12dabd2ea15b957d904fde27d2a016"
+    },
+    {
+      "section": ".text.custom_tick",
+      "address": "0x08008f28",
+      "size": 16,
+      "sha256": "884d607d672ab70714c462e0b0eb1f06984e668930f79dea7faea0d30fb67285"
+    },
+    {
+      "section": ".patch.tick_read",
+      "address": "0x0800cfd6",
+      "size": 2,
+      "sha256": "0a9ba8b0cd6e0a2e8a6848cc7c2e09fd1d138c0d327add8249872a24e81a9202"
+    },
+    {
+      "section": ".patch.tick_clear",
+      "address": "0x0800cfde",
+      "size": 2,
+      "sha256": "596cc565aa3e4853b2fdbedb8c95413b48b1e47ad0f562810c14a9e5504c6c53"
+    },
+    {
+      "section": ".patch.mode11",
+      "address": "0x08008e30",
+      "size": 4,
+      "sha256": "226725a9f43357a2ab8233f9196461a0cda4186413614c44f4a53e1478882c41"
+    },
+    {
+      "section": ".text.custom_release",
+      "address": "0x08008e34",
+      "size": 52,
+      "sha256": "51bde8cc63c0153f6da9a1e3847dc8e6d6959167f6293b1a4f4f519f468fb612"
+    },
+    {
+      "section": ".patch.mode10",
+      "address": "0x08008e78",
+      "size": 4,
+      "sha256": "62d91badf18f72e2648bd7e14a4c4a6164d9724a4e95d012f964cec88412a06c"
+    },
+    {
+      "section": ".text.custom_wave",
+      "address": "0x08008e7c",
+      "size": 64,
+      "sha256": "d36a76fd775c0306428fde6e157952304ac9ec2fbb86d7cd2c8d88aa2491c65e"
+    },
+    {
+      "section": ".text.custom_smooth",
+      "address": "0x08008eda",
+      "size": 44,
+      "sha256": "8996a19ae9bb32db27fbd43d800dc4ccac60368a79164ecea926de38b647c38a"
+    },
+    {
+      "section": ".patch.mode9",
+      "address": "0x08008f24",
+      "size": 4,
+      "sha256": "fd195510bd0654abdc3478688ae66125d5485e1b2da9351c3832ca2045eba066"
+    },
+    {
+      "section": ".patch.mode8",
+      "address": "0x08008f6c",
+      "size": 4,
+      "sha256": "a0599674834232c373e4bd292bb9f7bcfe649da1a6f9932c251855929d0756dd"
+    },
+    {
+      "section": ".patch.mode4",
+      "address": "0x08009134",
+      "size": 4,
+      "sha256": "6cf056eeec3356a90ca9b329d7bbbae497e4ad8cdcc17f15ef5b60594ca9da1f"
+    },
+    {
+      "section": ".patch.mode12",
+      "address": "0x08009144",
+      "size": 4,
+      "sha256": "20926a6f0399de9cddbd8552e093aefdee91405bf8d2fbb0aa3973f3d9bcef35"
+    },
+    {
+      "section": ".patch.speed_base",
+      "address": "0x0800923e",
+      "size": 4,
+      "sha256": "870a822c917310e49711c83b591e56758c68485458f100720787f28396ee19a6"
+    },
+    {
+      "section": ".text.custom_draw",
+      "address": "0x0800aa68",
+      "size": 300,
+      "sha256": "48dabfb5be634ad5a6e48edb95e5f31bbd7c825f735b273afb0839b2bf4e753c"
+    },
+    {
+      "section": ".text.custom_color",
+      "address": "0x0800b5ac",
+      "size": 120,
+      "sha256": "f314df060b35ff0039f47784bc0a2354e9486321e1cf90b5d225574e31683b6f"
+    },
+    {
+      "section": ".text.custom_constellation",
+      "address": "0x0800b62e",
+      "size": 108,
+      "sha256": "612dd26a1a510ed1c5bc7f251d4d12485ee9706666a96110af61bd45387c8098"
+    },
+    {
+      "section": ".rodata.CUSTOM_X",
+      "address": "0x0800b69c",
+      "size": 96,
+      "sha256": "c62e9be911fb28482f9821bb9b4d9145d0e9d5e9108d28e48ce1e0f1bb55506e"
+    },
+    {
+      "section": ".rodata.CUSTOM_Y",
+      "address": "0x0800b944",
+      "size": 96,
+      "sha256": "001cc6fb80495c358b5163cf2e0f84dcfdce5fe501bf8dfb9548f13c3758cfc2"
+    },
+    {
+      "section": ".text.custom_drop",
+      "address": "0x0800b9fc",
+      "size": 52,
+      "sha256": "f2b86aaddc78516cf285362df24b133732287805d50d3a00a12f6f46a18cfe29"
+    },
+    {
+      "section": ".text.custom_input",
+      "address": "0x0800bcac",
+      "size": 128,
+      "sha256": "ea24cf218079cdc7d4702cb2683f56b4edc9c6fa82a6121c9ba996257162fbb6"
+    },
+    {
+      "section": ".text.custom_frame",
+      "address": "0x0800bdd0",
+      "size": 312,
+      "sha256": "f04d31adc485f43abfda33e4607d62f0542ffc3b83a4a8a5492e726ac32526a3"
+    },
+    {
+      "section": ".patch.release",
+      "address": "0x0800ca10",
+      "size": 4,
+      "sha256": "604ebf7abc6f3e2b98cb9549c03a622d60e898cd88a98baad67692c03924436c"
+    },
+    {
+      "section": ".patch.input",
+      "address": "0x0800ca64",
+      "size": 4,
+      "sha256": "77b6f461f56415ecbc08460e3aea62d28caa392689d31c25690e8ab100601a96"
+    }
+  ],
+  "recovery_path_verified": false,
+  "note": "Owner reported successful use on one board. Independent emergency recovery remains unverified."
+}
