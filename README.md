@@ -11,7 +11,16 @@
 >
 > **Emergency recovery is unverified.** If the keyboard stops showing up over USB, the updater may be unable to restore it. Keep an untouched copy of the original V28 package before you start. Do not disconnect USB or interrupt power while the updater is writing.
 
-[Download R3](firmware/fuji-afterglow-r3.bin) · [Download stock V28](firmware/dark-project-fuji-v2-ansi-stock-v28.bin) · [SHA-256](firmware/SHA256SUMS) · [Build manifest](firmware/manifest.json)
+## Downloads
+
+| Windows package | Firmware |
+| --- | --- |
+| [Fuji Afterglow R3 ZIP](https://github.com/cleavex123/fuji-afterglow/releases/download/r3/fuji-afterglow-r3-windows.zip) | Custom RGB effects |
+| [Dark Project stock V28 ZIP](https://github.com/cleavex123/fuji-afterglow/releases/download/r3/dark-project-fuji-v2-ansi-stock-v28-windows.zip) | Original factory firmware |
+
+Both ZIPs include the matching Dark Project updater, its companion files, and the selected firmware under the filename `firmware.bin`. Extract the entire ZIP before running the updater.
+
+[All release files](https://github.com/cleavex123/fuji-afterglow/releases/tag/r3) · [ZIP checksums](https://github.com/cleavex123/fuji-afterglow/releases/download/r3/ZIP-SHA256SUMS) · [Raw firmware checksums](firmware/SHA256SUMS) · [Build manifest](firmware/manifest.json)
 
 Fuji Afterglow is an unofficial lighting mod. The effects run on the keyboard after installation and keep the existing mode names in the Dark Project configurator.
 
@@ -32,15 +41,14 @@ Waves are five keys wide and travel at about eight key positions per second at t
 
 The vendor package lists bootloader USB ID 2442:B071. I have not verified how to enter it if the main firmware fails to start.
 
-1. Obtain the **original V28 updater package for DPKB_FUJI_87_ANSI** from [Dark Project support](https://www.darkproject.eu/contact-us). Keep the extracted factory package intact. The project uses the updater and companion files from your own copy of the vendor package.
-2. Download or clone this repo. Run the following from its root, using a **new** destination folder:
+1. Download and extract the R3 ZIP into a new folder. Keep the stock V28 ZIP separately in case you want to return to factory firmware.
+2. Open `FWUpdate.exe` from the extracted R3 folder and follow the prompts. Keep USB connected during the write.
+3. After restart, check typing first. Select Ripples and press Space twice to check the start position and overlapping animations.
+4. To reinstall factory firmware while the keyboard still enumerates, extract the stock V28 ZIP into its own folder and open the updater from there.
 
-       powershell -NoProfile -File .\tools\prepare-update.ps1 -VendorPackage "C:\path\to\extracted-v28" -Destination "C:\path\to\fuji-afterglow-update"
+If you already have your own factory V28 package from [Dark Project support](https://www.darkproject.eu/contact-us), you can also prepare a separate R3 folder with the included script:
 
-3. Open FWUpdate.exe **from the prepared folder** and follow the vendor updater. Keep USB connected during the write. The preparation script copies files and checks hashes.
-4. After restart, check typing first. Select Ripples and press Space twice to check the start position and overlapping animations. To reinstall stock V28 while the keyboard is working, use the untouched factory package.
-
-The stock V28 download is the original Dark Project firmware image from the vendor package. It is provided separately for comparison or restoration and requires the matching Dark Project updater. The standalone image does not provide a way to enter emergency recovery.
+    powershell -NoProfile -File .\tools\prepare-update.ps1 -VendorPackage "C:\path\to\extracted-v28" -Destination "C:\path\to\fuji-afterglow-update"
 
 ## Rebuild and verify
 
