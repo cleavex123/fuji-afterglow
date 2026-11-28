@@ -6,6 +6,11 @@
 | --- | --- | --- |
 | V28 | R3 | DPKB_FUJI_87_ANSI (USB 342D:E40F) |
 
+> [!WARNING]
+> **Unofficial firmware. Flash at your own risk.** R3 worked on my own 87 Fuji V2 ANSI, but it could brick yours. Only flash it on **DPKB_FUJI_87_ANSI**. Compatibility with other models or hardware revisions has not been verified.
+>
+> **Emergency recovery is unverified.** If the keyboard stops showing up over USB, the updater may be unable to restore it. Keep an untouched copy of the original V28 package before you start. Do not disconnect USB or interrupt power while the updater is writing.
+
 [Download R3](firmware/fuji-afterglow-r3.bin) · [SHA-256](firmware/SHA256SUMS) · [Build manifest](firmware/manifest.json)
 
 Fuji Afterglow is an unofficial lighting mod. The effects run on the keyboard after installation and keep the existing mode names in the Dark Project configurator.
@@ -25,7 +30,7 @@ Waves are five keys wide and travel at about eight key positions per second at t
 
 ## Install on Windows
 
-The maintainer tested R3 on one Fuji V2 ANSI. **Emergency recovery remains unverified.** If the keyboard stops enumerating after an update, the usual updater may be unable to reach it. The vendor package lists bootloader USB ID 2442:B071, but we have not verified an independent way to enter it. Use only the exact ANSI model above.
+The vendor package lists bootloader USB ID 2442:B071. I have not verified how to enter it if the main firmware fails to start.
 
 1. Obtain the **original V28 updater package for DPKB_FUJI_87_ANSI** from [Dark Project support](https://www.darkproject.eu/contact-us). Keep the extracted factory package intact. The project uses the updater and companion files from your own copy of the vendor package.
 2. Download or clone this repo. Run the following from its root, using a **new** destination folder:
@@ -46,6 +51,4 @@ Install Python dependencies with **python -m pip install -r requirements.txt**. 
     python tools/build_image.py path/to/original/firmware.bin build/afterglow.elf build/fuji-afterglow-r3.bin
     python tools/verify_image.py path/to/original/firmware.bin --image build/fuji-afterglow-r3.bin
 
-The test harness runs the ARM code with simulated RAM and checks key positions, repeated presses, timing, color transitions and the brightness pipeline. USB hardware, on-device frame rate and emergency recovery are outside its scope.
-
-**Кратко по-русски:** патч только для Fuji V2 ANSI. Сохрани заводской пакет V28, подготовь отдельную папку скриптом выше и запускай FWUpdate.exe оттуда. Способ аварийного отката пока не подтверждён.
+The test harness runs the ARM code with simulated RAM and checks key positions, repeated presses, timing, color transitions and the brightness pipeline. USB hardware, on-device frame rate and emergency recovery are outside its scope.\
